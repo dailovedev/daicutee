@@ -1,15 +1,16 @@
 {
-  "_huong_dan": [
-    "type: update = cap nhat, fix = fix bug, maintenance = bao tri",
-    "Them thong bao moi bang cach them 1 muc vao danh sach notices, thong bao moi nhat de len tren cung",
-    "date: ngay dang YYYY-MM-DD"
-  ],
   "notices": [
     {
-      "content": "Tool ghep anh Blox Fruits: 281 muc anh that trong game, the gia vang, xuat PNG. Lien he Zalo admin: 0787502522",
-      "date": "2026-12-22",
-      "title": "Ra mat Tool ghep anh",
-      "type": "update"
+      "type": "update",
+      "title": "Free Tool Ghép Ảnh",
+      "content": "free đến hết tháng 12 nhé anh em",
+      "date": "2026-12-22"
+    },
+    {
+      "type": "update",
+      "title": "Tool Ghép Ảnh Ra Mắt",
+      "content": "",
+      "date": "2026-12-22"
     }
   ]
 }
