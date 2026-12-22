@@ -1,8 +1,8 @@
 {
-  "_huong_dan": [
-    "Khach mo tool se thay ma thiet bi QD-XXXX-XXXX, copy gui admin qua Zalo 0787502522",
-    "Admin them ma do vao danh sach devices o duoi, commit len GitHub la khach tu vao duoc tool",
-    "expires: ngay het han YYYY-MM-DD, bo di neu vinh vien. Muon khoa khach thi xoa dong cua khach do"
-  ],
-  "devices": []
+  "devices": [
+    {
+      "device_code": "QD-4GCJ-WPDR",
+      "name": "Quang Đại"
+    }
+  ]
 }
