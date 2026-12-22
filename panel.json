@@ -1,12 +1,6 @@
 {
-  "_huong_dan": [
-    "mode: free = vao thang khong can key, paid = chi ai co key moi vao duoc, maintenance = bao tri, chan vao tool",
-    "approved: danh sach khach da duoc duyet. Dung cong cu Admin trong tool de tao dong JSON (ip_code + key_hash + expires) roi dan vao day",
-    "key_hash la ma hoa SHA-256 cua ma may + key, khong bao gio ghi key goc vao file nay",
-    "expires: ngay het han dang YYYY-MM-DD, de trong hoac bo di neu key vinh vien"
-  ],
-  "approved": [],
-  "maintenance_message": "Tool dang bao tri de fix loi, ban quay lai sau nhe. Lien he Zalo admin: 0787502522",
-  "mode": "free",
-  "zalo": "0787502522"
+  "mode": "paid",
+  "maintenance_message": "Tool dang bao tri de fix loi, ban quay lai sau nhe.",
+  "zalo": "0787502522",
+  "approved": []
 }
