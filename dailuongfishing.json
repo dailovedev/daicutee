@@ -48,9 +48,7 @@
       "badge": "Tiết kiệm nhất",
       "description": "Mua một lần dùng mãi mãi, không lo hết hạn hay phải gia hạn lại.",
       "duration": "Vĩnh viễn",
-      "features": [
-      
-      ],
+      "features": [],
       "highlight": false,
       "id": "lifetime",
       "name": "Key Vĩnh Viễn",
@@ -58,9 +56,9 @@
       "price": 199000
     }
   ],
-  "script": "https://github.com/quangdai05/dailuongfish/raw/refs/heads/main/dailuongfishing.user.js")",
+  "script": "https://github.com/quangdai05/dailuongfish/raw/refs/heads/main/dailuongfishing.user.js",
   "scriptName": "DaiLuong Fishing",
-  "scriptUrl": "",
+  "scriptUrl": "https://github.com/quangdai05/dailuongfish/raw/refs/heads/main/dailuongfishing.user.js",
   "shopName": "DaiLuong Fishing",
   "status": "online",
   "steps": [
