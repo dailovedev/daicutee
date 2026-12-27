@@ -1,1 +1,76 @@
-
+{
+  "adminZalo": "0787502522",
+  "notice": "Key được cấp nhanh qua Zalo sau khi thanh toán. Hỗ trợ cài đặt miễn phí.",
+  "plans": [
+    {
+      "badge": "",
+      "description": "Gói dùng thử ngắn hạn, mở đầy đủ tính năng để trải nghiệm trước khi mua gói dài.",
+      "duration": "1 ngày",
+      "features": [
+        "Dùng thử đầy đủ tính năng",
+        "Hỗ trợ cài đặt qua Zalo"
+      ],
+      "highlight": false,
+      "id": "1d",
+      "name": "Key 1 Ngày",
+      "oldPrice": 15000,
+      "price": 10000
+    },
+    {
+      "badge": "",
+      "description": "Phù hợp câu thường xuyên trong tuần, đầy đủ Auto + trộn mồi.",
+      "duration": "7 ngày",
+      "features": [
+        "Đầy đủ tính năng Auto + trộn mồi",
+        "Cập nhật miễn phí trong thời hạn key"
+      ],
+      "highlight": false,
+      "id": "7d",
+      "name": "Key 7 Ngày",
+      "oldPrice": 45000,
+      "price": 30000
+    },
+    {
+      "badge": "Phổ biến nhất",
+      "description": "Gói cân bằng nhất cho người câu mỗi ngày, tiết kiệm hơn mua lẻ từng tuần.",
+      "duration": "30 ngày",
+      "features": [
+        "Cập nhật miễn phí trong thời hạn key",
+        "Ưu tiên hỗ trợ khi có lỗi"
+      ],
+      "highlight": true,
+      "id": "30d",
+      "name": "Key 30 Ngày",
+      "oldPrice": 120000,
+      "price": 80000
+    },
+    {
+      "badge": "Tiết kiệm nhất",
+      "description": "Mua một lần dùng mãi mãi, không lo hết hạn hay phải gia hạn lại.",
+      "duration": "Vĩnh viễn",
+      "features": [
+      
+      ],
+      "highlight": false,
+      "id": "lifetime",
+      "name": "Key Vĩnh Viễn",
+      "oldPrice": 299000,
+      "price": 199000
+    }
+  ],
+  "script": "-- DaiLuong Fishing v1.0.0\n-- Dán script của bạn vào trường \"script\" trong file dailuongfishing.json trên GitHub, web sẽ tự cập nhật.\nprint(\"DaiLuong Fishing\")",
+  "scriptName": "DaiLuong Fishing",
+  "scriptUrl": "",
+  "shopName": "DaiLuong Fishing",
+  "status": "online",
+  "steps": [
+    "Chọn gói key phù hợp ở tab Bảng giá",
+    "Bấm Mua ngay để nhắn Zalo cho admin 0787502522",
+    "Thanh toán và nhận key",
+    "Copy script ở tab Trang chính và dán vào để dùng"
+  ],
+  "tagline": "g",
+  "updatedAt": "27/12/2026",
+  "version": "1.0.0",
+  "zaloUrl": "https://zalo.me/0787502522"
+}
